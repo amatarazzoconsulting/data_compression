@@ -1,7 +1,3 @@
-Here is a comprehensive, newly written `README.md` for the repository, synthesizing the algorithm descriptions, file structures, byte savings, and comparisons to existing methods based on the repository's production manuals.
-
-***
-
 # Data Compression Algorithms
 
 A comprehensive suite of advanced, specialized, and highly optimized data compression algorithms implemented in modern C++ (C++17). This repository provides single-header, zero-dependency solutions tailored for specific data types, bridging the gap between generic compressors and highly specialized, state-of-the-art formats.
