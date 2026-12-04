@@ -1,4 +1,5 @@
 # Data Compression Algorithms
+## By Anthony Matarazzo (c) 2026
 
 A comprehensive suite of advanced, specialized, and highly optimized data compression algorithms implemented in modern C++ (C++17). This repository provides single-header, zero-dependency solutions tailored for specific data types, bridging the gap between generic compressors and highly specialized, state-of-the-art formats.
 
