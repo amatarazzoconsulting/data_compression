@@ -1,4 +1,4 @@
-# Web Nibble Encoder — Production Manual
+# Web Nibble Stream — Production Manual
 
 **Document ID:** WNE-PM-001
 **Version:** 1.0
