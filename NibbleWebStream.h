@@ -25,7 +25,8 @@ inline std::vector<uint8_t> encode(const std::string& input) {
     std::string minified = minifyWhitespace(input);
     std::vector<uint8_t> result;
     result.reserve(minified.size());
-    for (char ch : minified) result.push_back(static_cast<uint8_t>(ch));
+    for (char ch : minified)
+        result.push_back(static_cast<uint8_t>(ch));
     return result;
 }
 
